@@ -74,7 +74,8 @@ class Graph:
         if start not in self.stk_data:
             return None
         
-        visited = set[start]
+        visited = set()
+        visited.add(start)
         queue = [start]
         result = []
 
